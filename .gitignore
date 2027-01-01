@@ -1,0 +1,7 @@
+data/cleaned_data.csv
+*.env
+.env
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
